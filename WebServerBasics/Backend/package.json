@@ -1,0 +1,19 @@
+{
+  "name": "learn",
+  "version": "1.0.0",
+  "description": "Basic to learn Server Client",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "server": "node server.js"
+  },
+  "keywords": [
+    "Server",
+    "Host",
+    "Client",
+    "Api"
+  ],
+  "author": "Anirudh Girish",
+  "license": "ISC"
+}
